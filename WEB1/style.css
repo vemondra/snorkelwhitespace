@@ -1,0 +1,31 @@
+h1{color: yellowgreen;font-size: 42px; font-family:"futura";}
+h2 {color:yellow;}
+p{color: deepskyblue}
+body {background-color:purple;}
+.div1 {
+    background-color: aqua;
+    width:50%; /*this is responsive to browser*/
+    height:200px;
+    margin: 32px;
+    padding: 10px;
+    border: inset 15px #2ec634;
+    border-radius: 35px
+}
+.div2 {
+    background-color: greenyellow;
+    width:20%;
+    height:200px;
+    margin: 32px;
+    padding: 10px;
+    border: ridge 15px #00ffbb;
+    border-radius: 15px
+}
+.div3 {
+    background-color: #64931c;
+    width:75%;
+    height:200px;
+    margin: 32px;
+    padding: 10px;
+    border: solid 15px #ff009c;
+    border-radius: 44px
+}
